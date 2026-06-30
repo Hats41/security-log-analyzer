@@ -1,0 +1,47 @@
+# ──────────────── Python ────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ──────────────── Node / Frontend ────────────────
+node_modules/
+frontend/dist/
+frontend/build/
+*.tsbuildinfo
+.eslintcache
+
+# ──────────────── Environment ────────────────
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# ──────────────── Docker ────────────────
+docker-compose.override.yml
+
+# ──────────────── IDE ────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ──────────────── Logs & Data ────────────────
+*.log
+data/sample_logs/*.log
+!data/sample_logs/.gitkeep
+data/uploads/
